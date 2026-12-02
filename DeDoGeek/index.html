@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dé do Quiz | Testes seus conhecimentos com o Dé</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark">
+
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    Dé do Quiz | AnimeQuiz
+                </a>
+
+                <!-- Botão Mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Abrir menu">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav ms-auto">
+
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about" data-i18n="navAbout">
+                                Sobre
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#faq" data-i18n="navFaq">
+                                FAQ
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item dropdown">
+                            <button class="nav-link dropdown-toggle" id="settingsDropdown" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false" data-i18n="settingsMenu">
+                                ⚙️ Ajustes
+                            </button>
+
+                            <ul class="dropdown-menu dropdown-menu-end" data-bs-auto-close="outside"
+                                aria-labelledby="settingsDropdown">
+
+                                <li>
+                                    <h6 class="dropdown-header" data-i18n="settingsAppearance">
+                                        🎨 Aparência
+                                    </h6>
+                                </li>
+
+                                <li>
+                                    <button class="dropdown-item theme-toggle" id="themeToggle" type="button">
+                                        🌙 Alternar tema
+                                    </button>
+                                </li>
+
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+
+                                <li>
+                                    <h6 class="dropdown-header" data-i18n="settingsLanguage">
+                                        🌎 Idioma
+                                    </h6>
+                                </li>
+
+                                <li class="px-3 pb-2">
+                                    <label class="dropdown-item-text" for="languageSelect" data-i18n="languageLabel">
+                                        Escolha o idioma:
+                                    </label>
+                                </li>
+
+                                <li class="px-3 pb-2">
+                                    <select class="form-select form-select-sm" id="languageSelect">
+                                        <option value="pt-br">🇧🇷 Português (Brasil)</option>
+                                        <option value="en">🇺🇸 English</option>
+                                        <option value="es">🇪🇸 Español</option>
+                                    </select>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <section id="hero" class="hero">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <!-- Hero Content -->
+                    <div class="col-lg-6" data-aos="fade-right">
+
+                        <h1 data-i18n="heroTitle">
+                            Você conhece mesmo seus animes favoritos?
+                        </h1>
+
+                        <p data-i18n="heroDescription">
+                            Teste seus conhecimentos, desafie sua memória
+                            e descubra se você é realmente um fã de animes!
+                        </p>
+
+                        <a href="#anime-selection" class="btn btn-primary" data-i18n="heroButton">
+                            Começar agora
+                        </a>
+
+
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="col-lg-6" data-aos="fade-left">
+
+                        <div class="hero-image">
+                            <img src="./img/animes/animes-imagemhero.jpg" alt="foto com imagens dos animes da shounen">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="anime-selection" class="anime-selection">
+
+            <div class="container">
+
+                <!-- Section Title -->
+                <div class="text-center" data-aos="fade-up">
+
+
+                    <h2 data-i18n="animeTitle">Escolha seu anime!</h2>
+
+                    <p data-i18n="animeDescription">
+                        Selecione seu universo favorito e mostre
+                        que você entende tudo sobre ele.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Anime Cards -->
+                <div class="row gy-3">
+
+                    <!-- Naruto -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="0">
+                        <div class="anime-card" data-anime="naruto">
+                            <img src="./img/animes/naruto-animecard.jpg" alt="Naruto">
+                            <h3>Naruto</h3>
+                        </div>
+                    </div>
+
+                    <!-- JoJo's Bizarre Adventure -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="100">
+                        <div class="anime-card" data-anime="jojos">
+                            <img src="./img/animes/jojos-animecard.jpg" alt="JoJo's Bizarre Adventure">
+                            <h3>JoJo's</h3>
+                        </div>
+                    </div>
+
+                    <!-- One Piece -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="200">
+                        <div class="anime-card" data-anime="one-piece">
+                            <img src="./img/animes/onepiece-animecard.jpg" alt="One Piece">
+                            <h3>One Piece</h3>
+                        </div>
+                    </div>
+
+                    <!-- Demon Slayer -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="300">
+                        <div class="anime-card" data-anime="demon-slayer">
+                            <img src="./img/animes/demonslayer-animecard.jpg" alt="Demon Slayer">
+                            <h3>Demon Slayer</h3>
+                        </div>
+                    </div>
+
+                    <!-- Jujutsu Kaisen -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="400">
+                        <div class="anime-card" data-anime="jujutsu-kaisen">
+                            <img src="./img/animes/jujutsu-animecard.jpg" alt="Jujutsu Kaisen">
+                            <h3>Jujutsu Kaisen</h3>
+                        </div>
+                    </div>
+
+                    <!-- Attack on Titan -->
+                    <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="500">
+                        <div class="anime-card" data-anime="attack-on-titan">
+                            <img src="./img/animes/aot-animecard.jpg" alt="Attack on Titan">
+                            <h3>Attack on Titan</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div id="game-setup" class="game-setup mt-5 d-none">
+
+                    <div class="difficulty-setup mx-auto text-center">
+
+                        <h3 class="mb-3">Escolha a dificuldade</h3>
+
+                        <select id="difficultySelect" class="form-select mb-4">
+                            <option value="easy">Fácil</option>
+                            <option value="medium">Médio</option>
+                            <option value="hard">Difícil</option>
+                        </select>
+
+                        <button id="startQuiz" class="btn btn-primary" disabled>
+                            Começar partida
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SOBRE O PROJETO -->
+        <section id="about" class="about-section">
+            <div class="container">
+
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 data-i18n="aboutTitle">Sobre o Dé do Quiz</h2>
+
+                    <p data-i18n="aboutDescription">
+                        Um projeto criado para descobrir quem realmente
+                        entende de anime e quem só assiste pela abertura.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4" data-aos="fade-up">
+                        <div class="about-content">
+                            <h3 data-i18n="missionTitle">🎌 Nossa missão</h3>
+
+                            <p data-i18n="missionDescription">
+                                Testar seus conhecimentos, desafiar sua memória
+                                e provar que assistir 300 episódios não
+                                significa saber responder uma pergunta.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="about-content">
+                            <h3 data-i18n="numbersTitle">📊 Números oficiais*</h3>
+
+                            <p data-i18n="numbersDescription">
+                                999+ fãs desafiados, 42 universos de anime,
+                                100% de chance de encontrar uma pergunta
+                                que você jurava saber.
+                            </p>
+
+                            <small data-i18n="numbersDisclaimer">
+                                *Oficialmente inventados pela equipe.
+                            </small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="about-content">
+                            <h3 data-i18n="objectiveTitle">🏆 Nosso objetivo</h3>
+
+                            <p data-i18n="objectiveDescription">
+                                Encontrar o verdadeiro mestre dos animes.
+                                O título é honorário, mas o orgulho é real.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+        <!-- FIM SOBRE O PROJETO -->
+
+        <!-- PERGUNTAS FREQUENTES -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 data-i18n="faqTitle">Perguntas frequentes</h2>
+
+                    <p data-i18n="faqDescription">
+                        Ficou com alguma dúvida? Talvez a gente tenha uma resposta!
+                    </p>
+                </div>
+
+                <div class="accordion" id="faqAccordion">
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="headingOne">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#answerOne" aria-expanded="false" aria-controls="answerOne"
+                                data-i18n="faqQuestion1">
+                                Preciso ser um especialista em animes?
+                            </button>
+                        </h3>
+
+                        <div id="answerOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body" data-i18n="faqAnswer1">
+                                Não! Mas conhecer pelo menos o nome do protagonista já ajuda bastante.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#answerTwo" aria-expanded="false" aria-controls="answerTwo"
+                                data-i18n="faqQuestion2">
+                                Posso jogar quantas vezes quiser?
+                            </button>
+                        </h3>
+
+                        <div id="answerTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body" data-i18n="faqAnswer2">
+                                Claro! A derrota faz parte do treinamento de qualquer derrotado.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#answerThree" aria-expanded="false" aria-controls="answerThree"
+                                data-i18n="faqQuestion3">
+                                O que acontece se eu errar uma pergunta?
+                            </button>
+                        </h3>
+
+                        <div id="answerThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body" data-i18n="faqAnswer3">
+                                Você perde pontos, conhecimento e aproximadamente 3 segundos de vida.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#answerFour" aria-expanded="false" aria-controls="answerFour"
+                                data-i18n="faqQuestion4">
+                                O Dé do Quiz é oficialmente reconhecido pela Associação dos Otakus?
+                            </button>
+                        </h3>
+
+                        <div id="answerFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body" data-i18n="faqAnswer4">
+                                Sim, mas isso não é um ponto positivo!.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- FIM PERGUNTAS FREQUENTES -->
+
+
+
+    </main>
+
+
+
+    <div class="cookie-banner" id="cookieBanner">
+
+        <div class="cookie-content">
+
+            <h3 data-i18n="cookieTitle">🍪 Sua privacidade importa!</h3>
+
+            <p data-i18n="cookieDescription">
+                Utilizamos armazenamento local para guardar suas preferências
+                e melhorar sua experiência no Dé do Quiz.
+            </p>
+
+            <div class="cookie-buttons">
+
+                <button class="btn btn-primary" id="acceptCookies" data-i18n="cookieAccept">
+                    Aceitar
+                </button>
+
+                <button class="btn btn-outline-light" id="rejectCookies" data-i18n="cookieReject">
+                    Recusar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row g-4 text-center text-md-start">
+
+                <div class="col-md-4">
+                    <h2 data-i18n="footerBrand">🎲 Dé do Quiz</h2>
+                    <p data-i18n="footerDescription">
+                        O lugar onde seu conhecimento sobre animes
+                        será colocado à prova.
+
+                        "Eu assisti todos os animes!."
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h3 data-i18n="footerContactTitle">📞 Central do Otaku</h3>
+                    <p data-i18n="footerPhone">Telefone: (00) 00000-0000</p>
+                    <p data-i18n="footerEmail">E-mail: suporte@dedoquiz.example</p>
+                    <p data-i18n="footerHours">Atendimento: quando o protagonista acordar.</p>
+                    <small data-i18n="footerFakeContact">Contatos fictícios para fins de humor.</small>
+                </div>
+
+                <div class="col-md-4">
+                    <h3 data-i18n="footerLocationTitle">📍 Nossa localização</h3>
+                    <p data-i18n="footerAddress">Associação Hunter, Vila Konoha.</p>
+                    <p data-i18n="footerReference">Próximo à loja de ramen do Ichiraku.</p>
+                    <p data-i18n="footerZip">CEP: 00000-000</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                <p data-i18n="footerCredits">
+                    Desenvolvido com café, HTML, CSS e muita procrastinação.
+                </p>
+
+                <p class="copyright" data-i18n="footerCopyright">
+                    &copy; 2026 Dé do Quiz. Todos os direitos reservados.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const settingsMenu = document.querySelector("#settingsDropdown + .dropdown-menu");
+
+            if (settingsMenu) {
+                settingsMenu.addEventListener("click", function (event) {
+                    event.stopPropagation();
+                });
+            }
+        });
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <script src="./js/main.js"></script>
+
+
+
+</body>
+
+</html>
