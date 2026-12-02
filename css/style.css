@@ -1,0 +1,686 @@
+/* ========================================
+   1. VARIÁVEIS E TEMAS
+======================================== */
+
+:root {
+    --color-background: #111827;
+    --color-card: #1F2937;
+    --color-primary: #8B5CF6;
+    --color-text: #F9FAFB;
+    --color-text-secondary: #9CA3AF;
+    --color-border: #374151;
+    --color-navbar: #111827;
+}
+
+/* Tema claro */
+:root[data-theme="light"] {
+    --color-background: #F5F3FF;
+    --color-card: #FFFFFF;
+    --color-primary: #7C3AED;
+    --color-text: #1F2937;
+    --color-text-secondary: #6B7280;
+    --color-border: #DDD6FE;
+    --color-navbar: rgba(255, 255, 255, 0.9);
+}
+
+
+/* ========================================
+   2. CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Fundo do tema claro */
+:root[data-theme="light"] body {
+    background: linear-gradient(
+        135deg,
+        #F5F3FF 0%,
+        #EEF2FF 50%,
+        #FAF5FF 100%
+    );
+    background-attachment: fixed;
+}
+
+
+/* ========================================
+   3. HEADER E NAVBAR
+======================================== */
+
+header {
+    background-color: var(--color-navbar);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--color-border);
+    transition: background-color 0.3s ease;
+}
+
+:root[data-theme="light"] header {
+    box-shadow: 0 2px 12px rgba(91, 33, 182, 0.06);
+}
+
+.navbar-brand {
+    color: var(--color-text);
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: var(--color-primary);
+}
+
+.nav-link {
+    color: var(--color-text-secondary);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--color-primary);
+}
+
+/* Cores da navbar no tema claro */
+:root[data-theme="light"] .navbar-dark .navbar-brand {
+    color: var(--color-text);
+}
+
+:root[data-theme="light"] .navbar-dark .navbar-nav .nav-link {
+    color: var(--color-text-secondary);
+}
+
+:root[data-theme="light"] .navbar-dark .navbar-nav .nav-link:hover,
+:root[data-theme="light"] .navbar-dark .navbar-nav .nav-link:focus {
+    color: var(--color-primary);
+}
+
+/* Ícone do menu mobile no tema claro */
+:root[data-theme="light"] .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Botão de alternância de tema */
+.navbar .navbar-nav .nav-link.theme-toggle {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+    padding: 9px 15px;
+    margin-left: 12px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.navbar .navbar-nav .nav-link.theme-toggle:hover {
+    background-color: #6D28D9;
+    border-color: #6D28D9;
+    color: #FFFFFF;
+}
+
+/* Mantém o contraste do botão de tema */
+.navbar-dark .navbar-nav .nav-link.theme-toggle,
+.navbar-dark .navbar-nav .nav-link.theme-toggle:hover,
+.navbar-dark .navbar-nav .nav-link.theme-toggle:focus {
+    color: #FFFFFF !important;
+}
+
+/* Menu de configurações */
+.navbar .dropdown-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar .dropdown-menu {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 230px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .dropdown-header {
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+.navbar .dropdown-item {
+    color: var(--color-text);
+    border-radius: 6px;
+    padding: 9px 12px;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    background-color: var(--color-border);
+    color: var(--color-primary);
+}
+
+.navbar .dropdown-item-text {
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+}
+
+.navbar .dropdown-divider {
+    border-color: var(--color-border);
+}
+
+.navbar .dropdown-menu .form-select {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+.navbar .dropdown-menu .form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+
+/* ========================================
+   4. HERO SECTION
+======================================== */
+
+.hero {
+    padding: 100px 0;
+}
+
+.hero h1 {
+    color: var(--color-text);
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    background-color: var(--color-primary);
+    border: none;
+    padding: 12px 28px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #7C3AED;
+    transform: translateY(-3px);
+}
+
+/* Imagem do Hero */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+
+/* ========================================
+   5. SELEÇÃO DE ANIMES
+======================================== */
+
+.anime-selection {
+    padding: 60px 0;
+}
+
+.anime-selection h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.anime-selection p {
+    color: var(--color-text-secondary);
+    margin-bottom: 40px;
+}
+
+/* Cards dos animes */
+.anime-card {
+    height: 100%;
+    padding: 10px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    text-align: center;
+    transition: background-color 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+.anime-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.anime-card h3 {
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.anime-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.18);
+}
+
+/* Destaque do anime selecionado */
+.anime-card.selected {
+    outline: 3px solid #8B5CF6;
+    outline-offset: 4px;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.45);
+}
+
+
+/* ========================================
+   6. SOBRE 
+======================================== */
+
+.about-section {
+    padding: 80px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.about-section h2 {
+    color: var(--color-text);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Card de destaque */
+.about-content {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    padding: 35px;
+    transition: 0.3s;
+}
+
+.about-content:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.15);
+}
+
+.about-content h3 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   7. FAQ SECTION
+======================================== */
+
+.faq-section {
+    padding: 80px 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.faq-section h2 {
+    color: var(--color-text);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.faq-section p {
+    color: var(--color-text-secondary);
+}
+
+/* Accordion */
+.faq-section .accordion-item {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    margin-bottom: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.faq-section .accordion-button {
+    background-color: var(--color-card);
+    color: var(--color-text);
+    font-weight: bold;
+    box-shadow: none;
+}
+
+.faq-section .accordion-button:not(.collapsed) {
+    background-color: var(--color-card);
+    color: var(--color-primary);
+}
+
+.faq-section .accordion-button:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.faq-section .accordion-body {
+    background-color: var(--color-card);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    border-top: 1px solid var(--color-border);
+}
+
+/* Ícone do accordion no tema escuro */
+.faq-section .accordion-button::after {
+    filter: invert(1);
+}
+
+/* Ícone do accordion no tema claro */
+:root[data-theme="light"] .faq-section .accordion-button::after {
+    filter: none;
+}
+
+
+/* ========================================
+   8. FOOTER
+======================================== */
+
+.footer {
+    background-color: var(--color-card);
+    padding: 55px 0 20px;
+    border-top: 1px solid var(--color-border);
+    transition: background-color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.footer h2 {
+    color: var(--color-primary);
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.footer h3 {
+    color: var(--color-text);
+    font-size: 1.15rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.footer small {
+    color: var(--color-text-secondary);
+    font-size: 0.8rem;
+}
+
+.footer hr {
+    border-color: var(--color-border);
+    opacity: 1;
+    margin: 35px 0 20px;
+}
+
+.footer .copyright {
+    font-size: 0.85rem;
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   9. AVISO DE COOKIES
+======================================== */
+
+.cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 600px;
+    background-color: var(--color-card);
+    color: var(--color-text);
+    border: 1px solid var(--color-primary);
+    border-radius: 15px;
+    padding: 22px;
+    z-index: 9999;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cookie-content h3 {
+    color: var(--color-text);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.cookie-content p {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.cookie-buttons .btn {
+    flex: 1;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.cookie-buttons .btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.cookie-buttons .btn-primary:hover {
+    background-color: #6D28D9;
+    border-color: #6D28D9;
+}
+
+.cookie-buttons .btn-outline-secondary {
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+.cookie-buttons .btn-outline-secondary:hover {
+    background-color: var(--color-border);
+    color: var(--color-text);
+}
+
+
+/* ========================================
+   10. RESPONSIVIDADE
+======================================== */
+
+/* Tablets e celulares */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+
+    .anime-selection {
+        padding: 45px 0;
+    }
+
+    .anime-card {
+        padding: 8px;
+    }
+
+    .anime-card img {
+        height: 150px;
+    }
+
+    .anime-card h3 {
+        font-size: 0.9rem;
+    }
+
+    .faq-section {
+        padding: 50px 0;
+    }
+
+    .faq-section h2 {
+        font-size: 1.7rem;
+    }
+
+    .faq-section .accordion-button {
+        font-size: 0.95rem;
+        padding: 15px;
+    }
+
+    .faq-section .accordion-body {
+        font-size: 0.9rem;
+        padding: 15px;
+    }
+}
+
+/* Ajustes do aviso de cookies em telas pequenas */
+@media (max-width: 576px) {
+
+    .cookie-banner {
+        width: 94%;
+        padding: 15px;
+    }
+
+    .cookie-buttons {
+        flex-direction: column;
+    }
+}
+
+
+/* ========================================
+   ALTERNATIVAS DO QUIZ
+======================================== */
+
+.answer-option {
+    background-color: #1F2937;
+    color: #F9FAFB;
+    border: 1px solid #8B5CF6;
+    padding: 15px 20px;
+    text-align: left;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.answer-option:hover:not(:disabled) {
+    background-color: #374151;
+    color: #FFFFFF;
+    border-color: #A78BFA;
+}
+
+.answer-option:focus {
+    box-shadow: 0 0 0 0.2rem rgba(139, 92, 246, 0.25);
+}
+
+.answer-option:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.answer-option.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+    color: #FFFFFF;
+}
+
+.answer-option.btn-danger {
+    background-color: #DC3545;
+    border-color: #DC3545;
+    color: #FFFFFF;
+}
+
+/* BOTÃO VOLTAR AO INÍCIO - RESULTADO */
+
+a[href="./index.html"] {
+    background-color: #1F2937;
+    color: #F9FAFB;
+    border: 1px solid #8B5CF6;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a[href="./index.html"]:hover {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+}
+
+/* CONFIGURAÇÃO DE DIFICULDADE */
+
+.difficulty-setup {
+    max-width: 350px;
+    width: 100%;
+}
+
+.difficulty-setup h3 {
+    color: #F9FAFB;
+}
+
+.difficulty-setup .form-select {
+    background-color: #1F2937;
+    color: #F9FAFB;
+    border: 1px solid #8B5CF6;
+    text-align: center;
+}
+
+.difficulty-setup .form-select:focus {
+    border-color: #A78BFA;
+    box-shadow: 0 0 0 0.2rem rgba(139, 92, 246, 0.25);
+}
